@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0a0e27;
+    color: #e2e8f0;
+    font-family: "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #2563eb;
+    color: white;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0a0e27;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #2a3055;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #363f8b;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-gradient-to-r from-accent-blue to-blue-500 px-6 py-3 text-sm font-semibold text-white transition-all hover:from-accent-blue-dark hover:to-accent-blue hover:shadow-lg hover:shadow-accent-blue/25 focus:outline-none focus:ring-2 focus:ring-accent-blue focus:ring-offset-2 focus:ring-offset-navy-950 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg border border-border bg-transparent px-6 py-3 text-sm font-semibold text-white transition-all hover:bg-card hover:border-accent-blue focus:outline-none focus:ring-2 focus:ring-accent-blue focus:ring-offset-2 focus:ring-offset-navy-950;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center rounded-lg bg-gradient-to-r from-gold-dark to-gold px-6 py-3 text-sm font-semibold text-navy-950 transition-all hover:from-gold hover:to-gold-light hover:shadow-lg hover:shadow-gold/25 focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2 focus:ring-offset-navy-950;
+  }
+
+  .card {
+    @apply rounded-xl border border-border bg-card p-6 transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply hover:border-accent-blue/50 hover:bg-card-hover hover:shadow-xl hover:shadow-accent-blue/5 hover:-translate-y-1;
+  }
+
+  .skeleton {
+    @apply animate-pulse rounded bg-navy-800;
+  }
+
+  .input-field {
+    @apply w-full rounded-lg border border-border bg-navy-900 px-4 py-3 text-white placeholder-gray-500 transition-colors focus:border-accent-blue focus:outline-none focus:ring-1 focus:ring-accent-blue;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-gray-300 mb-1.5;
+  }
+
+  .section-title {
+    @apply text-3xl font-bold text-white md:text-4xl;
+  }
+
+  .section-subtitle {
+    @apply mt-3 text-lg text-gray-400;
+  }
+}
